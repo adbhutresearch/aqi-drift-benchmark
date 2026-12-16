@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "When Does Drift-Aware Retraining Help? A Weather-Informed Benchmark of Hourly AQI Forecasting in Six Indian Cities"
+authors:
+  - family-names: Dwivedi
+    given-names: Adbhut Prakash
+    affiliation: Harcourt Butler Technical University
+  - family-names: Singh
+    given-names: Raghuraj
+    affiliation: Harcourt Butler Technical University
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "When Does Drift-Aware Retraining Help? A Weather-Informed Benchmark of Hourly AQI Forecasting in Six Indian Cities"
+  authors:
+    - family-names: Dwivedi
+      given-names: Adbhut Prakash
+    - family-names: Singh
+      given-names: Raghuraj
+  conference:
+    name: "International Conference on Emerging Technologies and Innovation for Sustainability (EmergIN 2027)"
+    city: "Greater Noida"
+    country: IN
+  year: 2027

@@ -1,0 +1,13 @@
+# Versions used for the paper's results (Python 3.13)
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+statsmodels==0.15.*
+lightgbm==4.7.*
+xgboost==3.4.*
+torch==2.15.*
+river==0.27.*
+shap==0.54.*
+matplotlib
